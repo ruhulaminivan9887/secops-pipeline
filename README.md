@@ -107,6 +107,7 @@ Each detection is followed up like a SOC ticket: what fired, evidence, investiga
 | 006 | Suspicious "terms update" email in Spam, proven legitimate with SPF/DKIM/DMARC and link checks | Legitimate (Gmail false positive) | 
 | 007 | City Bank awareness email | Benign: legitimate bulk mail (DKIM-aligned DMARC pass) |
 | 008 | Nmap exposure scan of the lab Windows Server domain controller | No known-vulnerability finding (unauthenticated scan; 2 checks inconclusive); hardening notes for RDP and WinRM |
+| 009 | Splunk detection: repeated failed logins on Linux | Detection works on test data: 4 failed sudo logins in one 5-minute window flagged |
 
 ## License
 
